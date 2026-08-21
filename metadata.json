@@ -1,0 +1,6 @@
+{
+  "name": "GlassChat",
+  "description": "Ultra-private end-to-end encrypted messaging with glassy translucent UI, group voice calls, cross-platform file sharing, and disappearing messages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
